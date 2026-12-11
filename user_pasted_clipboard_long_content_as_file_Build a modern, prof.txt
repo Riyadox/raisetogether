@@ -1,0 +1,93 @@
+Build a modern, professional, fully responsive website for a nonprofit youth-led organization in Bangladesh called "RaiseTogether" (domain: [your domain]). 
+
+ABOUT THE ORGANIZATION
+RaiseTogether provides free English education to underprivileged children in rural and remote areas of Bangladesh. Volunteers (mostly university students and young professionals) teach small groups of children in open-air classes — under trees, in courtyards, in community spaces. Mission: [one-line mission]. Vision: [one-line vision]. Founded: [year]. Based in: [city], Bangladesh.
+
+DESIGN DIRECTION
+- Look and feel: trustworthy, warm, hopeful, and modern — on the level of leading humanitarian organizations such as the Bangladesh Red Crescent Society, UNICEF, Save the Children, BRAC, charity: water, and Teach For All. Take inspiration from their structure and clarity, but create an original identity.
+- Color palette: deep paddy green as the primary color, turmeric/mustard yellow as the accent for buttons and calls to action, off-white background, dark charcoal text. Ensure WCAG AA contrast.
+- Typography: one friendly rounded font for headings and one clean, highly readable font for body text. Both must support Bangla script (e.g., Hind Siliguri, Noto Sans Bengali, Baloo Da 2).
+- Large, authentic, documentary-style photography of children learning and volunteers teaching; use clearly marked placeholders where real photos will go.
+- Generous white space, clear hierarchy, subtle motion only where it helps. No cluttered layouts or stock-photo clichés.
+- Mobile-first: most visitors will be on phones with slower connections, so keep pages lightweight and fast.
+
+LANGUAGE
+Bilingual site: English and Bangla, with a clear language toggle in the header. Write all copy in simple, warm, specific language.
+
+SITE STRUCTURE
+
+1. Home
+   - Hero: strong headline, short subheadline, a large photo, and two buttons: "Volunteer with us" and "Donate".
+   - Impact numbers: children taught, volunteers, villages/districts reached, classes held (editable placeholders).
+   - "What we do" overview of programs with links.
+   - How it works: a simple 3–4 step visual (volunteers apply → get trained → teach weekly classes → children progress).
+   - Featured story of one child or volunteer.
+   - Map or list of districts where we work.
+   - Partners and supporters logo strip.
+   - Latest news / blog posts (3 cards).
+   - Final call to action band for volunteering and donating.
+
+2. About Us
+   - Our story, mission, vision, core values.
+   - Founder's message with photo.
+   - Team and board members (photo, name, role, short bio).
+   - Registration and legal info section (e.g., registration number, NGO Affairs Bureau / Department of Social Services — placeholders).
+
+3. Our Programs
+   - Individual program pages, e.g., Open-Air English Classes, Volunteer Teacher Training, School Supplies Drive, Community Reading Corners. Each with description, goals, photos, and impact.
+
+4. Volunteer (most important page)
+   - Why volunteer, what volunteers do, time commitment, benefits (certificate, training, experience, recommendation letters).
+   - Volunteer roles: Teaching volunteer, Field coordinator, Content/design volunteer, Event & fundraising volunteer, Remote/online volunteer.
+   - Volunteer FAQ.
+   - Testimonials from current volunteers.
+   - A complete multi-step online application form with progress indicator:
+     Step 1 – Personal info: full name, date of birth, gender, phone, email, district/upazila, current address, photo upload.
+     Step 2 – Education/occupation: institution, subject, year/job title, English proficiency level.
+     Step 3 – Volunteering preferences: preferred role(s), available days and hours, preferred district, previous volunteering experience, skills.
+     Step 4 – Motivation: "Why do you want to volunteer with RaiseTogether?" (short essay), how did you hear about us.
+     Step 5 – Emergency contact and reference.
+     Step 6 – Agreement checkboxes (code of conduct, child protection policy, consent to data use) and submit.
+   - Field validation, a confirmation screen after submission, and an automatic confirmation email to the applicant.
+   - Admin side: store applications in a database with a simple dashboard to view, filter, and mark applicants as pending/accepted/rejected, and export to CSV.
+
+5. Donate
+   - Clear donation options with suggested amounts in BDT showing what each amount provides (e.g., "৳500 = notebooks and pencils for 5 children").
+   - One-time and monthly giving.
+   - Payment placeholders for bKash, Nagad, Rocket, bank transfer, and card (e.g., SSLCommerz), plus an international option.
+   - Transparency note on how funds are used.
+
+6. Get Involved
+   - Partner with us (for schools, companies, NGOs), corporate sponsorship, fundraise for us, spread the word.
+
+7. Stories & News
+   - Blog with categories (field stories, news, events), search, and individual article pages with share buttons.
+
+8. Gallery
+   - Photo and video gallery organized by event/location.
+
+9. Transparency
+   - Annual reports, financial summaries (downloadable PDFs), policies.
+
+10. Child Protection & Safeguarding Policy (dedicated page — essential for any organization working with children).
+
+11. Contact
+   - Contact form, phone, email, office address, embedded map, WhatsApp button, social media links.
+
+12. FAQ, Privacy Policy, Terms of Use.
+
+GLOBAL ELEMENTS
+- Sticky header with logo, main navigation, language toggle, and a highlighted "Donate" button; mobile hamburger menu.
+- Footer with short mission statement, quick links, contact info, social icons (Facebook, Instagram, LinkedIn, YouTube), newsletter signup, and registration info.
+- Newsletter signup that stores emails.
+- Floating WhatsApp/chat button.
+
+TECHNICAL REQUIREMENTS
+- Fully responsive (mobile, tablet, desktop), fast loading, optimized images.
+- Accessible: semantic HTML, alt text, keyboard navigation, visible focus states, readable font sizes.
+- SEO-ready: page titles, meta descriptions, Open Graph tags for social sharing, sitemap.
+- Easy for non-technical staff to update content (CMS or simple admin panel).
+- Secure forms with spam protection.
+- Use realistic placeholder content everywhere, clearly marked so it can be replaced with real information.
+
+Start by building the Home page and the Volunteer page with the full application form, then the remaining pages.
