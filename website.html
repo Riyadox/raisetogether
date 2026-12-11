@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaiseTogether — Free English education for children in rural Bangladesh</title>
+<meta name="description" content="RaiseTogether is a youth-led nonprofit providing free English education to underprivileged children in rural and remote Bangladesh. Volunteer, donate, or partner with us.">
+<link rel="canonical" href="https://raisetogetherbd.org/">
+<meta name="theme-color" content="#1B5E3A">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RaiseTogether">
+<meta property="og:title" content="RaiseTogether — Free English education for children in rural Bangladesh">
+<meta property="og:description" content="Youth-led, community-rooted, free English classes under trees and in courtyards across rural Bangladesh. Teach one hour a week. Change a childhood.">
+<meta property="og:url" content="https://raisetogetherbd.org/">
+<meta property="og:image" content="https://raisetogetherbd.org/assets/og-image-1200x630.jpg">
+<meta property="og:locale" content="en_BD">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RaiseTogether — Free English education for children in rural Bangladesh">
+<meta name="twitter:description" content="Youth-led, community-rooted, free English classes for children in rural Bangladesh.">
+<meta name="twitter:image" content="https://raisetogetherbd.org/assets/og-image-1200x630.jpg">
+
+<!-- Favicon (inline SVG mark) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%231B5E3A'/%3E%3Cpath d='M20 29V15' stroke='%23F2B705' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M20 18c0-4.2 3.2-7.4 8.4-7.4 0 5.2-3.2 8.4-8.4 8.4Z' fill='%23F2B705'/%3E%3Cpath d='M20 23.5c0-3.7-2.8-6.4-7.4-6.4 0 4.8 2.8 7.4 7.4 7.4Z' fill='%23ffffff' opacity='.9'/%3E%3Cpath d='M12.5 31h15' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Organization schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "RaiseTogether",
+  "alternateName": "রেইজটুগেদার",
+  "url": "https://raisetogetherbd.org",
+  "logo": "https://raisetogetherbd.org/assets/logo.png",
+  "description": "A youth-led nonprofit providing free English education to underprivileged children in rural and remote Bangladesh.",
+  "foundingDate": "2021",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[House 00, Road 00, Placeholder]",
+    "addressLocality": "Dhaka",
+    "addressCountry": "BD"
+  },
+  "email": "hello@raisetogetherbd.org",
+  "telephone": "+880-1XXX-XXXXXX",
+  "sameAs": [
+    "https://facebook.com/raisetogetherbd",
+    "https://instagram.com/raisetogetherbd",
+    "https://linkedin.com/company/raisetogetherbd",
+    "https://youtube.com/@raisetogetherbd"
+  ]
+}
+</script>
+
+<style>
+/* ==========================================================================
+   1. DESIGN TOKENS
+   ========================================================================== */
+:root{
+  /* Deep paddy green family */
+  --green-900:#0F3B24;
+  --green-800:#14472C;
+  --green-700:#1B5E3A;   /* primary */
+  --green-600:#2A7A4E;
+  --green-100:#DCEBE1;
+  --green-50:#EDF5EF;
+
+  /* Turmeric / mustard accent */
+  --turmeric:#F2B705;
+  --turmeric-dark:#D9A200;
+  --turmeric-100:#FFF3CC;
+
+  /* Neutrals */
+  --offwhite:#FAF9F5;
+  --paper:#FFFFFF;
+  --ink:#20252A;          /* charcoal text */
+  --ink-2:#4B555D;
+  --line:#E3E3DA;
+
+  --radius:14px;
+  --radius-lg:22px;
+  --shadow-sm:0 1px 2px rgba(16,30,22,.06), 0 2px 10px rgba(16,30,22,.05);
+  --shadow-md:0 8px 28px rgba(16,30,22,.10);
+  --maxw:1160px;
+  --gutter:clamp(16px,4vw,32px);
+  --header-h:66px;
+
+  --font-head:'Baloo Da 2','Hind Siliguri',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-body:'Hind Siliguri',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+
+/* ==========================================================================
+   2. RESET / BASE
+   ========================================================================== */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{
+  margin:0;
+  font-family:var(--font-body);
+  font-size:17px;
+  line-height:1.65;
+  color:var(--ink);
+  background:var(--offwhite);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+[hidden]{display:none !important}
+img,svg{max-width:100%;display:block}
+h1,h2,h3,h4,h5{font-family:var(--font-head);line-height:1.18;letter-spacing:-.015em;margin:0 0 .5em;font-weight:700;color:var(--green-900)}
+h1{font-size:clamp(2rem,1.2rem + 3.4vw,3.4rem);font-weight:800}
+h2{font-size:clamp(1.55rem,1.15rem + 1.7vw,2.35rem)}
+h3{font-size:clamp(1.15rem,1.02rem + .55vw,1.35rem)}
+p{margin:0 0 1em}
+a{color:var(--green-700);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:var(--green-900)}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+:focus-visible{outline:3px solid var(--green-900);outline-offset:2px;border-radius:4px}
+.on-dark :focus-visible,
+.site-footer :focus-visible,
+.band :focus-visible,
+.btn-primary:focus-visible{outline-color:var(--turmeric)}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+::selection{background:var(--turmeric-100);color:var(--green-900)}
+
+/* ==========================================================================
+   3. LAYOUT UTILITIES
+   ========================================================================== */
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:clamp(48px,7vw,88px)}
+.section--tight{padding-block:clamp(36px,5vw,60px)}
+.section--paper{background:var(--paper)}
+.section--green{background:var(--green-900);color:#fff}
+.section--green h2,.section--green h3{color:#fff}
+.center{text-align:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5em;
+  font-family:var(--font-body);font-weight:600;font-size:.8rem;
+  letter-spacing:.13em;text-transform:uppercase;
+  color:var(--green-600);margin:0 0 .9em;
+}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--turmeric)}
+.section--green .eyebrow{color:var(--turmeric)}
+.lede{font-size:clamp(1.02rem,.95rem + .35vw,1.16rem);color:var(--ink-2);max-width:62ch}
+.section--green .lede{color:#D6E6DB}
+.stack > * + *{margin-top:1rem}
+
+/* ==========================================================================
+   4. BUTTONS
+   ========================================================================== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  min-height:50px;padding:.72em 1.5em;
+  font-family:var(--font-body);font-weight:600;font-size:1rem;line-height:1.2;
+  border-radius:999px;border:2px solid transparent;
+  text-decoration:none;cursor:pointer;
+  transition:transform .16s ease, background-color .16s ease, color .16s ease, box-shadow .16s ease, border-color .16s ease;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+
+/* Turmeric primary CTA — charcoal text for AA contrast */
+.btn-primary{background:var(--turmeric);color:#231A00;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.btn-primary:hover{background:var(--turmeric-dark);color:#231A00}
+/* Solid green */
+.btn-secondary{background:var(--green-700);color:#fff}
+.btn-secondary:hover{background:var(--green-800);color:#fff}
+/* Outline on light backgrounds */
+.btn-outline{background:transparent;color:var(--green-800);border-color:var(--green-700)}
+.btn-outline:hover{background:var(--green-50);color:var(--green-900)}
+/* Outline on dark backgrounds */
+.btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost-light:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff}
+.btn-sm{min-height:42px;padding:.5em 1.1em;font-size:.94rem}
+.btn-block{width:100%}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;transform:none}
+.link-arrow{display:inline-flex;align-items:center;gap:.4em;font-weight:600;text-decoration:none;color:var(--green-700)}
+.link-arrow svg{width:1em;height:1em;transition:transform .16s ease}
+.link-arrow:hover svg{transform:translateX(4px)}
+
+/* ==========================================================================
+   5. SKIP LINK
+   ========================================================================== */
+.skip-link{
+  position:absolute;left:12px;top:-100px;z-index:200;
+  background:var(--green-900);color:#fff;padding:.7em 1.2em;border-radius:0 0 10px 10px;
+  font-weight:600;text-decoration:none;transition:top .15s ease;
+}
+.skip-link:focus{top:0;color:#fff}
+
+/* ==========================================================================
+   6. HEADER
+   ========================================================================== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:var(--header-h);
+}
+.logo{display:flex;align-items:center;gap:.62rem;text-decoration:none;color:var(--green-900);flex:none}
+.logo-mark{width:38px;height:38px;flex:none}
+.logo-text{display:flex;flex-direction:column;line-height:1.05}
+.logo-text strong{font-family:var(--font-head);font-weight:800;font-size:1.12rem;letter-spacing:-.02em}
+.logo-text small{font-size:.68rem;color:var(--ink-2);letter-spacing:.03em;font-weight:500}
+
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.55em .72em;border-radius:999px;
+  font-size:.94rem;font-weight:500;color:var(--ink);text-decoration:none;
+  transition:background-color .15s ease,color .15s ease;
+}
+.main-nav a:hover{background:var(--green-50);color:var(--green-800)}
+.main-nav a.is-active{background:var(--green-50);color:var(--green-800);font-weight:600}
+
+.header-actions{display:flex;align-items:center;gap:.5rem;flex:none}
+
+.lang-toggle{
+  display:inline-flex;align-items:center;gap:.4em;
+  min-height:42px;padding:.4em .9em;
+  background:var(--paper);border:1.5px solid var(--line);border-radius:999px;
+  font-weight:600;font-size:.9rem;color:var(--green-800);
+  transition:border-color .15s ease,background-color .15s ease;
+}
+.lang-toggle:hover{border-color:var(--green-600);background:var(--green-50)}
+.lang-toggle svg{width:16px;height:16px}
+
+/* Hamburger */
+.nav-toggle{
+  display:none;width:44px;height:44px;padding:0;
+  background:transparent;border:1.5px solid var(--line);border-radius:12px;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{position:relative;display:block;width:20px;height:2px;background:var(--green-900);border-radius:2px;transition:background-color .2s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--green-900);border-radius:2px;
+  transition:transform .22s ease, top .22s ease;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+@media (max-width: 960px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-md);
+    padding:.6rem var(--gutter) 1rem;
+    display:none;
+  }
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.8em .9em;border-radius:12px;font-size:1rem}
+  .logo-text small{display:none}
+}
+@media (max-width: 420px){
+  .logo-text strong{font-size:1rem}
+  .header-actions .btn-sm{padding:.5em .85em;font-size:.86rem}
+}
+
+/* ==========================================================================
+   7. PHOTO PLACEHOLDERS
+   ========================================================================== */
+.ph{
+  position:relative;
+  width:100%;
+  aspect-ratio:var(--ratio, 4 / 3);
+  border-radius:var(--radius-lg);
+  border:2px dashed #B9CDBE;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(242,183,5,.20), transparent 46%),
+    radial-gradient(circle at 82% 88%, rgba(27,94,58,.16), transparent 52%),
+    linear-gradient(135deg,#EDF5EF 0%,#F6F3E6 100%);
+  display:grid;place-items:center;
+  overflow:hidden;
+  color:var(--green-800);
+  text-align:center;
+  padding:1rem;
+}
+.ph::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(45deg, rgba(27,94,58,.05) 0 10px, transparent 10px 20px);
+  pointer-events:none;
+}
+.ph-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:.45rem;max-width:34ch}
+.ph-inner svg{width:34px;height:34px;opacity:.65}
+.ph-label{
+  font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--green-900);color:#fff;padding:.34em .8em;border-radius:999px;
+}
+.ph-desc{font-size:.82rem;color:var(--ink-2);line-height:1.4;margin:0}
+.ph--round{border-radius:50%}
+.ph--tall{--ratio:3 / 4}
+
+/* ==========================================================================
+   8. HOME — HERO
+   ========================================================================== */
+.hero{
+  position:relative;
+  padding-block:clamp(32px,5vw,64px) clamp(44px,6vw,80px);
+  background:
+    radial-gradient(ellipse 70% 60% at 92% -10%, rgba(242,183,5,.18), transparent 60%),
+    radial-gradient(ellipse 60% 55% at 0% 100%, rgba(27,94,58,.09), transparent 62%),
+    var(--offwhite);
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid;gap:clamp(28px,4vw,54px);
+  grid-template-columns:1fr;
+  align-items:center;
+}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.02fr .98fr}
+}
+.hero h1{margin-bottom:.42em}
+.hero h1 .accent{
+  color:var(--green-700);
+  background:linear-gradient(transparent 62%, var(--turmeric-100) 62%);
+  padding-inline:.06em;
+}
+.hero-sub{font-size:clamp(1.02rem,.95rem + .45vw,1.19rem);color:var(--ink-2);max-width:56ch;margin-bottom:1.6em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+.hero-trust{
+  display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;
+  font-size:.86rem;color:var(--ink-2);margin:0;padding:0;list-style:none;
+}
+.hero-trust li{display:flex;align-items:center;gap:.4em}
+.hero-trust svg{width:15px;height:15px;color:var(--green-600);flex:none}
+.hero-media{position:relative}
+.hero-media .ph{box-shadow:var(--shadow-md)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;z-index:2;
+  display:flex;align-items:center;gap:.65rem;
+  background:var(--paper);border:1px solid var(--line);border-radius:16px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-md);max-width:min(270px,80%);
+}
+.hero-badge svg{width:26px;height:26px;color:var(--green-700);flex:none}
+.hero-badge p{margin:0;font-size:.8rem;line-height:1.3;color:var(--ink-2)}
+.hero-badge strong{display:block;font-family:var(--font-head);font-size:.98rem;color:var(--green-900)}
+
+/* ==========================================================================
+   9. IMPACT NUMBERS
+   ========================================================================== */
+.impact{background:var(--green-900);color:#fff;position:relative;overflow:hidden}
+.impact::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 100% at 50% 0%, rgba(242,183,5,.13), transparent 70%);
+  pointer-events:none;
+}
+.impact .wrap{position:relative;z-index:1}
+.impact-grid{
+  display:grid;gap:clamp(20px,3vw,32px);
+  grid-template-columns:repeat(2,1fr);
+  margin-top:clamp(24px,3vw,36px);
+}
+@media (min-width:820px){ .impact-grid{grid-template-columns:repeat(4,1fr)} }
+.impact-item{text-align:center;padding:.4rem}
+.impact-num{
+  font-family:var(--font-head);font-weight:800;
+  font-size:clamp(2.1rem,1.4rem + 2.6vw,3.1rem);line-height:1;
+  color:var(--turmeric);display:block;
+}
+.impact-label{display:block;margin-top:.5rem;font-size:.92rem;color:#CFE2D6;font-weight:500}
+.impact-note{margin-top:1.6rem;font-size:.8rem;color:#9BB8A7;text-align:center}
+
+/* ==========================================================================
+   10. CARDS
+   ========================================================================== */
+.card-grid{
+  display:grid;gap:clamp(16px,2.2vw,24px);
+  grid-template-columns:1fr;
+  margin-top:clamp(26px,3.4vw,42px);
+}
+@media (min-width:640px){ .card-grid--2{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:900px){
+  .card-grid--3{grid-template-columns:repeat(3,1fr)}
+  .card-grid--4{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1020px){ .card-grid--4{grid-template-columns:repeat(4,1fr)} }
+
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:clamp(20px,2.4vw,28px);
+  display:flex;flex-direction:column;
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#CBDCD0}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:1.1em}
+.card .link-arrow{margin-top:auto;font-size:.92rem}
+.icon-badge{
+  width:48px;height:48px;border-radius:14px;
+  display:grid;place-items:center;margin-bottom:1rem;
+  background:var(--green-50);color:var(--green-700);
+}
+.icon-badge svg{width:24px;height:24px}
+.icon-badge--accent{background:var(--turmeric-100);color:#8A6400}
+
+/* ==========================================================================
+   11. HOW IT WORKS
+   ========================================================================== */
+.steps{display:grid;gap:clamp(18px,2.4vw,26px);grid-template-columns:1fr;counter-reset:step;margin-top:clamp(26px,3.4vw,40px)}
+@media (min-width:700px){ .steps{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:1020px){ .steps{grid-template-columns:repeat(4,1fr)} }
+.step-card{position:relative;padding-top:.4rem}
+.step-num{
+  display:grid;place-items:center;
+  width:52px;height:52px;border-radius:50%;
+  background:var(--green-700);color:#fff;
+  font-family:var(--font-head);font-weight:800;font-size:1.28rem;
+  margin-bottom:1rem;
+  box-shadow:0 0 0 6px var(--green-50);
+}
+.step-card h3{font-size:1.1rem;margin-bottom:.35em}
+.step-card p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* ==========================================================================
+   12. STORY FEATURE
+   ========================================================================== */
+.story-grid{display:grid;gap:clamp(26px,4vw,54px);grid-template-columns:1fr;align-items:center}
+@media (min-width:880px){ .story-grid{grid-template-columns:.85fr 1.15fr} }
+.quote{
+  position:relative;
+  font-family:var(--font-head);
+  font-size:clamp(1.2rem,1rem + 1.1vw,1.65rem);
+  line-height:1.4;font-weight:600;color:var(--green-900);
+  margin:0 0 1.1rem;padding-left:1.6rem;
+  border-left:5px solid var(--turmeric);
+}
+.quote-attrib{display:flex;align-items:center;gap:.8rem;margin-bottom:1.2rem}
+.quote-attrib .ph{width:52px;height:52px;flex:none;border-radius:50%}
+.quote-attrib p{margin:0;font-size:.9rem;color:var(--ink-2);line-height:1.35}
+.quote-attrib strong{display:block;color:var(--ink);font-size:.98rem}
+
+/* ==========================================================================
+   13. DISTRICTS + MAP
+   ========================================================================== */
+.map-grid{display:grid;gap:clamp(22px,3vw,40px);grid-template-columns:1fr;align-items:start}
+@media (min-width:880px){ .map-grid{grid-template-columns:1fr 1fr} }
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.4rem 0 0}
+.chips li{
+  background:var(--green-50);border:1px solid #D3E5D9;color:var(--green-800);
+  border-radius:999px;padding:.38em 1em;font-size:.88rem;font-weight:500;
+}
+.map-ph{--ratio:16 / 11}
+
+/* ==========================================================================
+   14. PARTNERS
+   ========================================================================== */
+.partner-strip{
+  display:grid;gap:clamp(12px,2vw,22px);
+  grid-template-columns:repeat(2,1fr);
+  margin-top:clamp(22px,3vw,34px);
+}
+@media (min-width:700px){ .partner-strip{grid-template-columns:repeat(3,1fr)} }
+@media (min-width:960px){ .partner-strip{grid-template-columns:repeat(6,1fr)} }
+.partner-logo{
+  display:grid;place-items:center;
+  min-height:78px;padding:.8rem;
+  background:var(--paper);border:1px dashed #CDD8D0;border-radius:12px;
+  font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  color:#8A968D;text-align:center;line-height:1.3;
+  transition:border-color .16s ease,color .16s ease;
+}
+.partner-logo:hover{border-color:var(--green-600);color:var(--green-700)}
+
+/* ==========================================================================
+   15. NEWS CARDS
+   ========================================================================== */
+.post-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+  overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.post-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:#CBDCD0;color:inherit}
+.post-card .ph{border-radius:0;border:0;border-bottom:2px dashed #B9CDBE;--ratio:16 / 9}
+.post-body{padding:clamp(16px,2vw,22px);display:flex;flex-direction:column;flex:1}
+.post-tag{
+  align-self:flex-start;
+  font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  background:var(--turmeric-100);color:#7A5A00;padding:.3em .75em;border-radius:999px;margin-bottom:.75rem;
+}
+.post-card h3{font-size:1.08rem;line-height:1.3;margin-bottom:.5em}
+.post-date{font-size:.82rem;color:var(--ink-2);margin-top:auto;padding-top:.9rem}
+
+/* ==========================================================================
+   16. CTA BAND
+   ========================================================================== */
+.band{
+  background:
+    radial-gradient(ellipse 60% 120% at 85% 0%, rgba(242,183,5,.20), transparent 65%),
+    var(--green-800);
+  color:#fff;border-radius:var(--radius-lg);
+  padding:clamp(30px,4.6vw,58px);
+  display:grid;gap:1.6rem;
+  align-items:center;
+}
+@media (min-width:840px){ .band{grid-template-columns:1.4fr .9fr;gap:2.4rem} }
+.band h2{color:#fff;margin-bottom:.45em}
+.band p{color:#D6E6DB;margin-bottom:0;font-size:1.02rem}
+.band-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+
+/* ==========================================================================
+   17. FOOTER
+   ========================================================================== */
+.site-footer{background:var(--green-900);color:#C9DCCF;padding-top:clamp(40px,5vw,64px);font-size:.94rem}
+.footer-grid{
+  display:grid;gap:clamp(26px,3.4vw,44px);
+  grid-template-columns:1fr;
+  padding-bottom:clamp(28px,3.6vw,44px);
+}
+@media (min-width:640px){ .footer-grid{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:980px){ .footer-grid{grid-template-columns:1.5fr .8fr 1fr 1.2fr} }
+.site-footer h4{
+  color:#fff;font-family:var(--font-head);font-size:1rem;font-weight:700;
+  margin:0 0 1rem;letter-spacing:.01em;
+}
+.site-footer p{color:#A9C3B3;font-size:.9rem;line-height:1.6}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:.55rem}
+.footer-links a{color:#C9DCCF;text-decoration:none;font-size:.9rem}
+.footer-links a:hover{color:#fff;text-decoration:underline}
+.footer-contact{list-style:none;padding:0;margin:0;font-size:.9rem}
+.footer-contact li{display:flex;gap:.6rem;margin-bottom:.7rem;align-items:flex-start}
+.footer-contact svg{width:17px;height:17px;flex:none;margin-top:.18em;color:var(--turmeric)}
+.footer-contact a{color:#C9DCCF;text-decoration:none}
+.footer-contact a:hover{color:#fff;text-decoration:underline}
+
+.newsletter-form{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.newsletter-form input{
+  flex:1 1 150px;min-width:0;
+  min-height:46px;padding:.6em 1em;border-radius:999px;
+  border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);
+  color:#fff;font-family:inherit;font-size:.92rem;
+}
+.newsletter-form input::placeholder{color:#93B0A0}
+.newsletter-form input:focus-visible{outline-color:var(--turmeric);border-color:var(--turmeric)}
+.newsletter-note{font-size:.78rem;color:#8FAF9B;margin:.6rem 0 0}
+.newsletter-msg{font-size:.85rem;margin:.6rem 0 0;color:var(--turmeric);font-weight:600}
+
+.socials{display:flex;gap:.5rem;margin-top:1.1rem}
+.socials a{
+  display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
+  background:rgba(255,255,255,.08);color:#fff;transition:background-color .16s ease,transform .16s ease;
+}
+.socials a:hover{background:var(--turmeric);color:var(--green-900);transform:translateY(-2px)}
+.socials svg{width:18px;height:18px}
+
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  padding-block:1.3rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;
+  align-items:center;justify-content:space-between;
+  font-size:.8rem;color:#8FAF9B;
+}
+.footer-bottom nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem}
+.footer-bottom a{color:#A9C3B3;text-decoration:none}
+.footer-bottom a:hover{color:#fff;text-decoration:underline}
+.footer-reg{font-size:.78rem;color:#7F9C8A;margin-top:.5rem;line-height:1.5}
+
+/* ==========================================================================
+   18. FLOATING WHATSAPP
+   ========================================================================== */
+.float-wa{
+  position:fixed;right:clamp(14px,2.5vw,24px);bottom:clamp(14px,2.5vw,24px);z-index:90;
+  display:inline-flex;align-items:center;gap:.55rem;
+  min-height:52px;padding:.6em 1.1em;
+  background:#1FAF54;color:#fff;border-radius:999px;text-decoration:none;
+  font-weight:600;font-size:.92rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  transition:transform .16s ease, box-shadow .16s ease;
+}
+.float-wa:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.28);color:#fff}
+.float-wa svg{width:22px;height:22px;flex:none}
+@media (max-width:520px){
+  .float-wa span{display:none}
+  .float-wa{padding:0;width:54px;height:54px;justify-content:center}
+}
+
+/* ==========================================================================
+   19. VOLUNTEER PAGE
+   ========================================================================== */
+.page-hero{
+  background:
+    radial-gradient(ellipse 65% 80% at 88% 0%, rgba(242,183,5,.20), transparent 62%),
+    var(--green-900);
+  color:#fff;
+  padding-block:clamp(40px,6vw,76px);
+}
+.page-hero h1{color:#fff;margin-bottom:.4em;max-width:20ch}
+.page-hero .lede{color:#D6E6DB;margin-bottom:1.6rem}
+.breadcrumb{font-size:.82rem;color:#9BB8A7;margin:0 0 1rem;padding:0;list-style:none;display:flex;gap:.5rem;flex-wrap:wrap}
+.breadcrumb a{color:#C9DCCF;text-decoration:none}
+.breadcrumb a:hover{color:#fff;text-decoration:underline}
+.breadcrumb li+li::before{content:"›";margin-right:.5rem;color:#7F9C8A}
+
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:1rem}
+.feature-list li{display:flex;gap:.8rem;align-items:flex-start}
+.feature-list svg{width:22px;height:22px;flex:none;margin-top:.15em;color:var(--green-600)}
+.feature-list strong{display:block;color:var(--green-900);font-family:var(--font-head);font-size:1.02rem;margin-bottom:.15em}
+.feature-list p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.section--green .feature-list strong{color:#fff}
+.section--green .feature-list p{color:#C9DCCF}
+.section--green .feature-list svg{color:var(--turmeric)}
+
+.role-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.2vw,24px);transition:border-color .16s ease, box-shadow .16s ease;
+}
+.role-card:hover{border-color:var(--green-600);box-shadow:var(--shadow-sm)}
+.role-card h3{font-size:1.05rem;margin-bottom:.35em}
+.role-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.role-meta{display:inline-block;margin-top:.8rem;font-size:.76rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--green-600)}
+
+/* FAQ accordion */
+.faq{max-width:820px;margin:clamp(24px,3vw,38px) auto 0;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.15rem 0;cursor:pointer;list-style:none;
+  font-family:var(--font-head);font-weight:600;font-size:1.04rem;color:var(--green-900);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"";flex:none;width:11px;height:11px;
+  border-right:2.5px solid var(--green-700);border-bottom:2.5px solid var(--green-700);
+  transform:rotate(45deg);transition:transform .2s ease;margin-right:.35rem;
+}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq .faq-a{padding-bottom:1.25rem;font-size:.95rem;color:var(--ink-2);max-width:70ch}
+.faq .faq-a p{margin:0}
+
+/* Testimonials */
+.testi{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:clamp(20px,2.4vw,28px);display:flex;flex-direction:column;
+}
+.testi blockquote{margin:0 0 1.2rem;font-size:.97rem;color:var(--ink);line-height:1.65}
+.testi blockquote::before{content:"“";font-family:var(--font-head);font-size:2.4rem;line-height:0;color:var(--turmeric);vertical-align:-.28em;margin-right:.12em}
+.testi figcaption{display:flex;align-items:center;gap:.75rem;margin-top:auto}
+.testi .ph{width:46px;height:46px;flex:none;border-radius:50%}
+.testi figcaption p{margin:0;font-size:.86rem;color:var(--ink-2);line-height:1.35}
+.testi figcaption strong{display:block;color:var(--ink);font-size:.94rem}
+
+/* ==========================================================================
+   20. APPLICATION FORM
+   ========================================================================== */
+.apply{background:var(--green-50);border-top:1px solid #D8E8DD}
+.form-shell{
+  max-width:820px;margin:clamp(24px,3.4vw,40px) auto 0;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-sm);
+  overflow:hidden;
+}
+.demo-note{
+  background:var(--turmeric-100);border-bottom:1px solid #EBD99A;
+  padding:.85rem clamp(16px,3vw,28px);
+  font-size:.84rem;color:#6B4F00;line-height:1.5;
+  display:flex;gap:.6rem;align-items:flex-start;
+}
+.demo-note svg{width:18px;height:18px;flex:none;margin-top:.15em}
+.demo-note strong{color:#4A3600}
+
+/* Progress */
+.progress{padding:clamp(18px,2.6vw,26px) clamp(16px,3vw,28px) 0}
+.progress-bar{height:8px;background:var(--green-100);border-radius:999px;overflow:hidden}
+.progress-bar span{display:block;height:100%;width:16.66%;background:linear-gradient(90deg,var(--green-600),var(--green-700));border-radius:999px;transition:width .35s cubic-bezier(.3,.8,.4,1)}
+.progress-label{margin:.7rem 0 0;font-size:.86rem;color:var(--ink-2)}
+.progress-label b{color:var(--green-800)}
+.progress-steps{
+  display:none;list-style:none;margin:1rem 0 0;padding:0;
+  grid-template-columns:repeat(6,1fr);gap:.4rem;
+}
+@media (min-width:760px){ .progress-steps{display:grid} }
+.progress-steps li{
+  font-size:.72rem;line-height:1.25;color:#8A968D;font-weight:600;
+  padding-top:.5rem;border-top:3px solid var(--line);
+}
+.progress-steps li.is-done{border-top-color:var(--green-600);color:var(--green-700)}
+.progress-steps li.is-current{border-top-color:var(--turmeric);color:var(--green-900)}
+
+/* Steps */
+.form-body{padding:clamp(18px,3vw,30px)}
+.step{border:0;margin:0;padding:0;min-width:0}
+.step legend{
+  font-family:var(--font-head);font-weight:700;font-size:1.24rem;color:var(--green-900);
+  padding:0;margin-bottom:.2em;
+}
+.step-hint{font-size:.88rem;color:var(--ink-2);margin:0 0 1.5rem}
+
+.field{margin-bottom:1.15rem}
+.field > label,
+.field-label{
+  display:block;font-size:.9rem;font-weight:600;color:var(--ink);
+  margin-bottom:.4rem;
+}
+.req{color:#B3261E;font-weight:700}
+.optional{font-weight:400;color:var(--ink-2);font-size:.82rem}
+
+input[type="text"],input[type="email"],input[type="tel"],input[type="date"],
+input[type="number"],select,textarea{
+  width:100%;min-height:48px;
+  padding:.62em .9em;
+  font-family:inherit;font-size:1rem;color:var(--ink);
+  background:var(--paper);
+  border:1.5px solid #C9D3CC;border-radius:10px;
+  transition:border-color .15s ease, box-shadow .15s ease;
+}
+textarea{min-height:130px;resize:vertical;line-height:1.6}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234B555D' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.4rem}
+input:focus,select:focus,textarea:focus{border-color:var(--green-600);box-shadow:0 0 0 3px rgba(42,122,78,.16);outline:none}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--green-900);outline-offset:1px}
+input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#B3261E;background:#FFF6F5}
+.err{
+  display:none;margin:.4rem 0 0;font-size:.83rem;font-weight:600;color:#B3261E;
+}
+.err.is-visible{display:block}
+.hint{font-size:.8rem;color:var(--ink-2);margin:.35rem 0 0}
+
+.grid-2{display:grid;gap:0 1.1rem;grid-template-columns:1fr}
+@media (min-width:640px){ .grid-2{grid-template-columns:1fr 1fr} }
+
+/* Checkbox / radio groups */
+.check-group{display:grid;gap:.55rem;margin-top:.1rem}
+@media (min-width:560px){ .check-group--2{grid-template-columns:1fr 1fr} }
+.check{
+  display:flex;align-items:flex-start;gap:.65rem;
+  padding:.7rem .9rem;
+  border:1.5px solid #D7DED9;border-radius:10px;
+  font-size:.93rem;line-height:1.45;cursor:pointer;
+  transition:border-color .15s ease, background-color .15s ease;
+  background:var(--paper);
+}
+.check:hover{border-color:var(--green-600);background:var(--green-50)}
+.check input{
+  appearance:none;-webkit-appearance:none;
+  width:20px;height:20px;min-height:0;flex:none;margin:.08em 0 0;
+  border:2px solid #9BA8A0;border-radius:5px;background:#fff;
+  cursor:pointer;position:relative;
+  transition:background-color .15s ease, border-color .15s ease;
+}
+.check input[type="radio"]{border-radius:50%}
+.check input:checked{background:var(--green-700);border-color:var(--green-700)}
+.check input:checked::after{
+  content:"";position:absolute;left:5px;top:1px;
+  width:6px;height:11px;
+  border-right:2.6px solid #fff;border-bottom:2.6px solid #fff;
+  transform:rotate(42deg);
+}
+.check input[type="radio"]:checked::after{left:4px;top:4px;width:6px;height:6px;border:0;border-radius:50%;background:#fff;transform:none}
+.check input:focus-visible{outline:3px solid var(--green-900);outline-offset:2px}
+.check.is-error{border-color:#B3261E;background:#FFF6F5}
+
+/* File upload */
+.file-drop{
+  border:2px dashed #B9CDBE;border-radius:12px;background:var(--green-50);
+  padding:1.1rem;text-align:center;
+}
+.file-drop input[type="file"]{
+  width:100%;font-size:.9rem;padding:.35rem;border:0;background:transparent;min-height:auto;
+}
+.file-drop input[type="file"]::file-selector-button{
+  font-family:inherit;font-weight:600;font-size:.88rem;
+  padding:.55em 1.1em;margin-right:.8rem;
+  border:0;border-radius:999px;background:var(--green-700);color:#fff;cursor:pointer;
+}
+.file-drop input[type="file"]::file-selector-button:hover{background:var(--green-800)}
+.photo-preview{margin-top:.9rem;display:flex;align-items:center;gap:.8rem}
+.photo-preview img{width:64px;height:64px;object-fit:cover;border-radius:50%;border:2px solid var(--green-100)}
+.photo-preview p{margin:0;font-size:.85rem;color:var(--ink-2)}
+
+/* Form navigation */
+.form-nav{
+  display:flex;gap:.7rem;align-items:center;justify-content:space-between;
+  padding:clamp(16px,2.4vw,24px) clamp(16px,3vw,28px);
+  border-top:1px solid var(--line);background:#FCFCFA;
+}
+.form-nav .spacer{flex:1}
+.form-status{font-size:.82rem;color:var(--ink-2);margin:0}
+
+/* Success screen */
+.success{padding:clamp(28px,4vw,52px);text-align:center}
+.success-icon{
+  width:76px;height:76px;border-radius:50%;margin:0 auto 1.4rem;
+  display:grid;place-items:center;background:var(--green-50);color:var(--green-700);
+  animation:pop .45s cubic-bezier(.2,.9,.3,1.4);
+}
+.success-icon svg{width:38px;height:38px}
+@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion: reduce){ .success-icon{animation:none} }
+.success h2{margin-bottom:.6rem}
+.success p{max-width:52ch;margin-inline:auto;color:var(--ink-2)}
+.app-id{
+  display:inline-block;margin:1.1rem 0 1.5rem;
+  font-family:var(--font-head);font-weight:800;font-size:1.25rem;letter-spacing:.04em;
+  background:var(--turmeric-100);color:#6B4F00;padding:.45em 1.2em;border-radius:12px;
+}
+.success-steps{
+  list-style:none;padding:0;margin:1.5rem auto 2rem;max-width:440px;text-align:left;
+  display:grid;gap:.8rem;
+}
+.success-steps li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-2)}
+.success-steps span{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--green-100);color:var(--green-800);
+  display:grid;place-items:center;font-size:.75rem;font-weight:700;
+}
+
+/* ==========================================================================
+   21. DONATE PAGE
+   ========================================================================== */
+.amount-grid{
+  display:grid;gap:.7rem;grid-template-columns:repeat(2,1fr);
+  margin:1.4rem 0;
+}
+@media (min-width:720px){ .amount-grid{grid-template-columns:repeat(4,1fr)} }
+.amount{
+  position:relative;text-align:left;cursor:pointer;
+  background:var(--paper);border:2px solid var(--line);border-radius:14px;
+  padding:1rem .95rem;transition:border-color .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.amount:hover{border-color:var(--green-600)}
+.amount input{position:absolute;opacity:0;width:1px;height:1px}
+.amount .amt{display:block;font-family:var(--font-head);font-weight:800;font-size:1.35rem;color:var(--green-900);line-height:1.1}
+.amount .amt-desc{display:block;font-size:.8rem;color:var(--ink-2);line-height:1.35;margin-top:.35rem}
+.amount:has(input:checked){border-color:var(--green-700);background:var(--green-50);box-shadow:0 0 0 3px rgba(27,94,58,.12)}
+.amount:has(input:focus-visible){outline:3px solid var(--green-900);outline-offset:2px}
+
+.freq-toggle{
+  display:inline-flex;padding:4px;gap:4px;
+  background:var(--green-50);border:1px solid #D8E8DD;border-radius:999px;
+}
+.freq-toggle label{
+  position:relative;cursor:pointer;border-radius:999px;
+  padding:.55em 1.4em;font-size:.92rem;font-weight:600;color:var(--green-800);
+  transition:background-color .15s ease, color .15s ease, box-shadow .15s ease;
+}
+.freq-toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.freq-toggle label:has(input:checked){background:var(--green-700);color:#fff;box-shadow:var(--shadow-sm)}
+.freq-toggle label:has(input:focus-visible){outline:3px solid var(--green-900);outline-offset:2px}
+
+.pay-grid{display:grid;gap:.7rem;grid-template-columns:repeat(2,1fr);margin-top:1rem}
+@media (min-width:640px){ .pay-grid{grid-template-columns:repeat(3,1fr)} }
+.pay{
+  display:flex;flex-direction:column;justify-content:center;gap:.2rem;
+  border:1.5px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  background:var(--paper);font-size:.9rem;font-weight:600;color:var(--green-900);
+  transition:border-color .15s ease,background-color .15s ease;
+}
+.pay:hover{border-color:var(--green-600);background:var(--green-50)}
+.pay small{font-weight:400;font-size:.76rem;color:var(--ink-2)}
+
+.transparency-box{
+  background:var(--green-50);border:1px solid #D3E5D9;border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);margin-top:clamp(24px,3vw,36px);
+}
+.transparency-box h3{font-size:1.05rem;margin-bottom:.6rem}
+.transparency-box ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:var(--ink-2)}
+.transparency-box li{margin-bottom:.4rem}
+
+/* ==========================================================================
+   22. ADMIN (demo)
+   ========================================================================== */
+.admin-table{width:100%;border-collapse:collapse;font-size:.87rem;background:var(--paper)}
+.admin-table th,.admin-table td{padding:.7rem .8rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.admin-table th{background:var(--green-50);font-weight:600;color:var(--green-900);white-space:nowrap;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.admin-table td select{min-height:38px;padding:.3em .6em;font-size:.85rem;width:auto}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);margin-top:1.4rem}
+.status-pill{display:inline-block;padding:.2em .7em;border-radius:999px;font-size:.76rem;font-weight:700}
+.status-pending{background:var(--turmeric-100);color:#6B4F00}
+.status-accepted{background:#DCF0E2;color:#14532D}
+.status-rejected{background:#FBE0DE;color:#8C1D18}
+.admin-toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem}
+.admin-toolbar label{font-size:.86rem;font-weight:600;color:var(--ink-2)}
+.admin-toolbar select{width:auto;min-height:42px;padding:.4em .8em;font-size:.88rem}
+
+/* ==========================================================================
+   23. PLACEHOLDER PAGE
+   ========================================================================== */
+.placeholder-page{
+  min-height:60vh;display:grid;place-items:center;text-align:center;
+  padding-block:clamp(60px,9vw,120px);
+}
+.placeholder-page .ph{max-width:420px;margin:0 auto 2rem;--ratio:16/7}
+.placeholder-page p{max-width:52ch;margin-inline:auto;color:var(--ink-2)}
+.placeholder-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+
+/* ==========================================================================
+   24. REVEAL ON SCROLL (subtle)
+   ========================================================================== */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease, transform .5s ease}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+
+/* ==========================================================================
+   25. PRINT
+   ========================================================================== */
+@media print{
+  .site-header,.site-footer,.float-wa,.band,.hero-actions,.form-nav{display:none !important}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ==========================================================================
+     HEADER
+     ========================================================================== -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#/" aria-label="RaiseTogether — home">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <circle cx="20" cy="20" r="20" fill="#1B5E3A"/>
+        <path d="M20 29V15" stroke="#F2B705" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M20 18c0-4.2 3.2-7.4 8.4-7.4 0 5.2-3.2 8.4-8.4 8.4Z" fill="#F2B705"/>
+        <path d="M20 23.5c0-3.7-2.8-6.4-7.4-6.4 0 4.8 2.8 7.4 7.4 7.4Z" fill="#ffffff" opacity=".9"/>
+        <path d="M12.5 31h15" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">
+        <strong>RaiseTogether</strong>
+        <small data-i18n="logo.tag">Together we rise</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#/" data-nav="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#/about" data-nav="about" data-i18n="nav.about">About us</a></li>
+        <li><a href="#/programs" data-nav="programs" data-i18n="nav.programs">Our programs</a></li>
+        <li><a href="#/volunteer" data-nav="volunteer" data-i18n="nav.volunteer">Volunteer</a></li>
+        <li><a href="#/stories" data-nav="stories" data-i18n="nav.stories">Stories</a></li>
+        <li><a href="#/contact" data-nav="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Bangla">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/>
+        </svg>
+        <span id="langToggleText">বাংলা</span>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#/donate" data-i18n="nav.donate">Donate</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================================================================
+       PAGE: HOME
+       ====================================================================== -->
+  <div data-page="home">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Youth-led · Community-rooted · Bangladesh</p>
+          <h1>
+            <span data-i18n="hero.title1">Free English classes for</span>
+            <span class="accent" data-i18n="hero.title2">every child who wants to learn</span>
+          </h1>
+          <p class="hero-sub" data-i18n="hero.sub">
+            RaiseTogether is a youth-led nonprofit bringing free, joyful English education to children in
+            rural and remote Bangladesh — under trees, in courtyards, and in the heart of their own communities.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/volunteer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+              <span data-i18n="hero.ctaVolunteer">Volunteer with us</span>
+            </a>
+            <a class="btn btn-outline" href="#/donate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+              <span data-i18n="hero.ctaDonate">Donate</span>
+            </a>
+          </div>
+          <ul class="hero-trust">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="hero.trust1">Founded 2021</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="hero.trust2">14 districts</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span data-i18n="hero.trust3">No fees, ever</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="ph" role="img" aria-label="Placeholder for main photograph: children learning English in an open-air class under a tree, with a volunteer teacher">
+            <div class="ph-inner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-4.5-4.5L7 20"/></svg>
+              <span class="ph-label">Photo placeholder</span>
+              <p class="ph-desc">Hero image — children in an open-air English class under a tree, with a volunteer teacher. Suggested size: 1200×900px, documentary style, natural light.</p>
+            </div>
+          </div>
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 15 9l7 .6-5.3 4.7 1.6 6.9L12 17.8 5.7 21.2l1.6-6.9L2 9.6 9 9Z"/></svg>
+            <p>
+              <strong data-i18n="hero.badgeTitle">480 volunteer teachers</strong>
+              <span data-i18n="hero.badgeText">University students and young professionals teaching near their own homes.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT NUMBERS -->
+    <section class="section section--tight impact" aria-labelledby="impact-title">
+      <div class="wrap">
+        <div class="center">
+          <p class="eyebrow" data-i18n="impact.eyebrow">Our impact</p>
+          <h2 id="impact-title" data-i18n="impact.title">What we have built together</h2>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-item">
+            <span class="impact-num" data-count="3200" data-suffix="+">0</span>
+            <span class="impact-label" data-i18n="impact.kids">Children taught</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-num" data-count="480">0</span>
+            <span class="impact-label" data-i18n="impact.volunteers">Volunteer teachers</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-num" data-count="14">0</span>
+            <span class="impact-label" data-i18n="impact.districts">Districts reached</span>
+          </div>
+          <div class="impact-item">
+            <span class="impact-num" data-count="1850">0</span>
+            <span class="impact-label" data-i18n="impact.classes">Classes held</span>
+          </div>
+        </div>
+
+        <p class="impact-note" data-i18n="impact.note">
+          Placeholder figures — replace with verified numbers from the field dashboard each quarter.
+        </p>
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+    <section class="section" aria-labelledby="whatwedo-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="wwd.eyebrow">What we do</p>
+        <h2 id="whatwedo-title" data-i18n="wwd.title">Four simple things, done well</h2>
+        <p class="lede" data-i18n="wwd.sub">
+          We do not build schools. We work with what a community already has — its people, its spaces,
+          and its children's curiosity — and we add one thing: a young volunteer who shows up every week.
+        </p>
+
+        <div class="card-grid card-grid--4">
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 data-i18n="wwd.p1.title">Open-air English classes</h3>
+            <p data-i18n="wwd.p1.text">
+              Small groups of 8–12 children meet twice a week for joyful, speaking-first English lessons —
+              no fees, no textbooks required.
+            </p>
+            <a class="link-arrow" href="#/programs">
+              <span data-i18n="common.learnMore">Learn more</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="icon-badge icon-badge--accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3 data-i18n="wwd.p2.title">Volunteer teacher training</h3>
+            <p data-i18n="wwd.p2.text">
+              Every volunteer completes a 12-hour training on phonics, classroom kindness, and child
+              protection before their first class.
+            </p>
+            <a class="link-arrow" href="#/programs">
+              <span data-i18n="common.learnMore">Learn more</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v14H4z"/><path d="M8 8h8M8 12h5"/><path d="M9 18v3l3-3"/></svg>
+            </div>
+            <h3 data-i18n="wwd.p3.title">School supplies drive</h3>
+            <p data-i18n="wwd.p3.text">
+              Notebooks, pencils, and reading cards delivered directly to learners — because no child
+              should miss class for want of a pencil.
+            </p>
+            <a class="link-arrow" href="#/programs">
+              <span data-i18n="common.learnMore">Learn more</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="icon-badge icon-badge--accent" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/></svg>
+            </div>
+            <h3 data-i18n="wwd.p4.title">Community reading corners</h3>
+            <p data-i18n="wwd.p4.text">
+              Village libraries stocked with bilingual storybooks, open to every child in the community,
+              all week long.
+            </p>
+            <a class="link-arrow" href="#/programs">
+              <span data-i18n="common.learnMore">Learn more</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section--paper" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
+        <h2 id="how-title" data-i18n="how.title">From application to a child's first English sentence</h2>
+
+        <ol class="steps">
+          <li class="step-card">
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3 data-i18n="how.s1.title">Apply online</h3>
+            <p data-i18n="how.s1.text">Fill in the volunteer form. It takes about ten minutes and you can save your progress.</p>
+          </li>
+          <li class="step-card">
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3 data-i18n="how.s2.title">Get trained</h3>
+            <p data-i18n="how.s2.text">A 12-hour training, online or in person, plus a child-protection briefing and a reference check.</p>
+          </li>
+          <li class="step-card">
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3 data-i18n="how.s3.title">Teach weekly</h3>
+            <p data-i18n="how.s3.text">Two one-hour classes a week with a group of 8–12 children in your own district.</p>
+          </li>
+          <li class="step-card">
+            <div class="step-num" aria-hidden="true">4</div>
+            <h3 data-i18n="how.s4.title">Children progress</h3>
+            <p data-i18n="how.s4.text">Termly assessments track reading and speaking progress — and we celebrate it together.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FEATURED STORY -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <div class="ph ph--tall" role="img" aria-label="Placeholder for portrait photograph: a young student holding an English storybook">
+          <div class="ph-inner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-4.5-4.5L7 20"/></svg>
+            <span class="ph-label">Photo placeholder</span>
+            <p class="ph-desc">Portrait of Rima, 11, reading a storybook. Suggested: 900×1200px, portrait orientation, warm natural light.</p>
+          </div>
+        </div>
+
+        <div>
+          <p class="eyebrow" data-i18n="story.eyebrow">A story from the field</p>
+          <h2 id="story-title" data-i18n="story.title">It started with one class under a mango tree</h2>
+          <blockquote class="quote" data-i18n="story.quote">
+            I used to be afraid of English. Now I read the storybook to my little sister every night.
+          </blockquote>
+          <div class="quote-attrib">
+            <div class="ph ph--round" role="img" aria-label="Placeholder for a small portrait of Rima"><span class="ph-label" style="font-size:.6rem;padding:.3em .6em">Photo</span></div>
+            <p>
+              <strong data-i18n="story.name">Rima, 11</strong>
+              <span data-i18n="story.role">Class five · Sirajganj (placeholder)</span>
+            </p>
+          </div>
+          <p data-i18n="story.body">
+            In 2022, one volunteer began teaching nine children in a courtyard in Sirajganj. Today, more than
+            forty children from that village attend classes twice a week — and their parents run the reading
+            corner themselves. This is what "community-rooted" means to us.
+          </p>
+          <a class="link-arrow" href="#/stories">
+            <span data-i18n="story.cta">Read more stories</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHERE WE WORK -->
+    <section class="section section--paper" aria-labelledby="map-title">
+      <div class="wrap map-grid">
+        <div>
+          <p class="eyebrow" data-i18n="map.eyebrow">Where we work</p>
+          <h2 id="map-title" data-i18n="map.title">14 districts, and growing carefully</h2>
+          <p class="lede" data-i18n="map.sub">
+            We only open a new district when we have a trained local coordinator and at least five volunteer
+            teachers ready. Slow growth, deep roots.
+          </p>
+          <ul class="chips">
+            <li data-i18n="d.dhaka">Dhaka</li>
+            <li data-i18n="d.sirajganj">Sirajganj</li>
+            <li data-i18n="d.kurigram">Kurigram</li>
+            <li data-i18n="d.sunamganj">Sunamganj</li>
+            <li data-i18n="d.satkhira">Satkhira</li>
+            <li data-i18n="d.bhola">Bhola</li>
+            <li data-i18n="d.rangpur">Rangpur</li>
+            <li data-i18n="d.khulna">Khulna</li>
+            <li data-i18n="d.mymensingh">Mymensingh</li>
+            <li data-i
